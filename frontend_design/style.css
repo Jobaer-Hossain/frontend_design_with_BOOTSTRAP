@@ -1,0 +1,248 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.topbar {
+  background-color: #e2851b;
+  padding: 10%;
+  width: flex;
+  height: 10%;
+  /*border: 5px solid gray;*/
+  margin: 0;
+  
+}
+.topbar p {
+  padding: auto;
+  color: white;
+  text-align: right;
+  padding:auto;
+  font-size: 10%;
+  margin: 0;
+}
+.no-underline {
+  text-decoration: none;
+  color: white; 
+}
+.no-underline:hover {
+  text-decoration: underline;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;   
+  padding: 4%;
+  border-bottom: 1% solid #ccc;
+}
+
+.left-block {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  height: 60%;
+  width: 100%;
+  object-fit: contain;
+}
+
+.right-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0px;
+}
+
+.top-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.top-links a {
+  text-decoration: none;
+  color: black;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #eb0e0e;
+}
+
+.button-login {
+  margin-left: auto; 
+  background-color: #82ebc4;
+  border: 2px solid #56dfdf;
+  border-radius: 15px;
+  color: white;
+  padding: 5px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.button-login a {
+  color: white;
+  text-decoration: none;
+  font-family: Georgia;
+  margin-left: 5px;
+}
+
+.sub-title {
+  color: gray;
+}
+.greenfont {
+  color: rgb(101, 209, 228);
+}
+
+.hero {
+  display: flex;                /* Divides into two parts */
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  background-color: #f3f2cc;   
+  height: 300px;             
+}
+
+.hero-left {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.hero-left h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero-right h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero-left button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.hero-right {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-right img {
+  height: 375px;
+  width: 600px;
+}
+
+.hero-left img {
+  height: 375px;
+  width: 600px;
+}
+
+.custom-video {
+  width: 600px;         
+  height: 317px;        
+  border: 5px solid #f1efef; 
+  border-radius: 10px;  
+  display: block;
+  margin: 10px auto;
+}
+
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.second-bar {
+  background-color: #87d0fa;
+  padding: 10px;
+  width: flex;
+  height: 12px;
+  margin: 0;
+  
+}
+.second-bar p {
+  padding: auto;
+  color: black;
+  text-align: left;
+  padding:auto;
+  font-size: 12px;
+  margin: 0;
+}
+
+.highlight {
+  background-color: red;
+  color: white;           
+  padding: 2px 6px;       
+  border-radius: 4px;     
+  font-weight: bold;
+}
+
+.hero1 {
+  display: flex; 
+  margin-top: 50px;            
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  background-color: white;   
+  height: 300px;               
+}
+
+.hero2 {
+  display: flex; 
+  margin-top: 50px;            
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  background-color: rgba(250, 250, 249, 0.952);   
+  height: 300px;               
+}
+.table-wrapper {
+  background-color: white;    
+  padding: 30px;                   
+  border-radius: 16px;             
+  width: fit-content;              
+  margin: 20px auto;         
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+.info-table {
+  width: 100%;
+  border-collapse: collapse;       
+  background-color: white;    
+  border-radius: 20px;    
+  border: none;                     
+}
+
+.info-table th,
+.info-table td {
+  padding: 12px 16px;
+  border: none;                   
+  text-align: left;
+}
+
+.info-table th {
+  background-color: rgb(243, 241, 219);        
+  font-weight: bold;
+}
